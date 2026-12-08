@@ -4,8 +4,13 @@ A company run by Grok Bots, owned by one dad who is not a programmer.
 
 I'm Steve. I live in the Dallas area, I grew up in Taiwan, and I know a little old C++. I run dozens of Grok Bots as a small company. This repo shows how it works, with the formats the bots use, so you can copy them.
 
-**Watch the 80-second demo video:** [DEMO VIDEO LINK: coming soon]
-**See the team map:** [MAP PICTURE OR PAGE LINK GOES HERE]
+**Watch the 80-second demo video:** [Watch on YouTube](https://youtu.be/HNaQCfv2dmI)
+
+[![80-second demo video: Steve's Grok Bot company](https://img.youtube.com/vi/HNaQCfv2dmI/hqdefault.jpg)](https://youtu.be/HNaQCfv2dmI)
+
+**See the team map:**
+
+![Team org chart: Steve, the top chief bot, and the business teams, with separate QA bots in gold](docs/org-chart.png)
 
 ## What the bots do
 
