@@ -8,10 +8,6 @@ I'm Steve. I live in the Dallas area, I grew up in Taiwan, and I know a little o
 
 [![80-second demo video: Steve's Grok Bot company](https://img.youtube.com/vi/HNaQCfv2dmI/hqdefault.jpg)](https://youtu.be/HNaQCfv2dmI)
 
-**See the team map:**
-
-![Team org chart: Steve, the top chief bot, and the business teams, with separate QA bots in gold](docs/org-chart.png)
-
 ## What the bots do
 
 One top chief bot, called The One and Only, sits over a chief for each business:
